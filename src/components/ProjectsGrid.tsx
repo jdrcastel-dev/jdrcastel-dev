@@ -136,7 +136,7 @@ export default function ProjectsGrid({ projects, labels }: { projects: Project[]
               );
             })}
           </div>
-          <ul className="relative grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <ul className="relative grid gap-4 md:grid-cols-2">
             <AnimatePresence mode="popLayout" initial={false}>
               {visible.map((p) => (
                 <m.li
@@ -146,7 +146,7 @@ export default function ProjectsGrid({ projects, labels }: { projects: Project[]
                   animate={{ opacity: 1, scale: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.4, ease }}
-                  className={cn(p.featured && "md:col-span-2 lg:col-span-3")}
+                  className={cn(p.featured && "md:col-span-2")}
                 >
                   <ProjectCard p={p} labels={labels} />
                 </m.li>

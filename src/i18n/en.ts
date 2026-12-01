@@ -25,6 +25,7 @@ const en = {
     status: "Open to Software Developer roles",
     hello: "Hi, I'm Juan.",
     role: "Software developer",
+    lead: "Focused on React, TypeScript and Node.js, with a background in production support. I build useful web applications across the stack.",
     ctaProjects: "See projects",
     techLabel: "Technologies I work with",
     pauseMotion: "Pause animations",
@@ -39,51 +40,43 @@ const en = {
     eyebrow: "About",
     title: "A bit about me",
     paragraphs: [
-      "I'm a software developer focused on React, TypeScript and Node.js, with a background in production support. I'm looking for a role where I can build useful web applications across the stack, contribute to a team and grow as an engineer.",
-      "I started coding at 17, studied Computer Programming and Analysis at Seneca, and built prototypes during my internship at the Government of Ontario. Today I resolve production incidents for enterprise customers at OpenText, so I know how real systems fail and how to fix them.",
+      "Software developer focused on React, TypeScript and Node.js, with a background in production support. I'm looking for a software developer role where I can build useful web applications across the stack, contribute to a team and grow as an engineer.",
+      "I started coding at 17, made the President's Honour List at Seneca and earned a Very Good rating during my internship at the Government of Ontario. At OpenText I've closed 228 enterprise support cases, so I know how real systems fail and what it takes to get customers back up and running.",
       "Outside of tech, you'll find me playing soccer, at the gym, playing drums or gaming with friends.",
     ],
   },
   projects: {
     eyebrow: "Projects",
     title: "Selected work",
-    lead: "Web apps, APIs and tools I've built across the stack, and how each one works.",
+    lead: "What I've built and what it does for the people who use it.",
     filters: { all: "All", web: "Web", backend: "Backend", aws: "AWS", extensions: "Extensions" },
     stackLabel: "Tech stack",
     whatTitle: "What it does",
     howTitle: "How it works",
-    links: { api: "API code", ui: "UI code", code: "Code" },
+    links: { site: "kasshy.com", api: "API code", ui: "UI code", code: "Code" },
     items: [
       {
         id: "kasshy",
         title: "Kasshy",
-        summary: "A personal finance app for newcomers and young people in Canada.",
+        summary: "Helps newcomers and young people in Canada see exactly what's left in their monthly budget.",
         bullets: [
-          "Users can import bank transactions, sort spending by category and see how much is left in their monthly budget.",
-          "Built the web interface with Next.js and connected it to a NestJS API that uses PostgreSQL to store transactions and budgets.",
+          "Users import their bank transactions, categorize spending and see what's left in their monthly budget.",
+          "Built the Next.js web app and the NestJS API that stores transactions and budgets in PostgreSQL.",
         ],
       },
       {
         id: "fragments",
         title: "Fragments",
-        summary: "A web interface and API for storing and converting text and images.",
+        summary: "Lets signed-in users store text and images and get them back in the format they need.",
         bullets: [
           "Users sign in with Amazon Cognito and can retrieve a saved fragment in another format, such as Markdown to HTML.",
-          "Automated unit and integration tests with GitHub Actions and configured tagged releases to deploy to Amazon ECS.",
-        ],
-      },
-      {
-        id: "incidenthub",
-        title: "IncidentHub",
-        summary: "A ticket API that flags missed response deadlines.",
-        bullets: [
-          "An AI-assisted triage step summarizes each new ticket and suggests a priority for a support agent to review.",
+          "Every tagged release is tested in GitHub Actions and deployed to Amazon ECS automatically.",
         ],
       },
       {
         id: "timer",
         title: "Timer SaaS Team",
-        summary: "A browser extension I built for the OpenText SaaS support team.",
+        summary: "A browser extension the OpenText SaaS support team uses to get back to Available after breaks.",
         bullets: [
           "After an agent saves a 15-minute break or 1-hour lunch, it counts down and sets the agent back to Available automatically.",
           "Countdown, downloadable JSON logs, and timer recovery after a page refresh or browser restart.",
@@ -101,11 +94,6 @@ const en = {
         alt: "Fragments architecture: the web UI calls the Express API, which runs in Docker on Amazon ECS, checks Cognito tokens (JWT), stores fragment data in S3 and metadata in DynamoDB.",
         nodes: { ui: "Web UI", api: "Express API", auth: "Cognito", data: "S3", meta: "DynamoDB" },
         captions: { api: "Docker · ECS" },
-      },
-      incidenthub: {
-        alt: "IncidentHub architecture: a new ticket reaches the NestJS API, which stores it in PostgreSQL and sends it to an LLM that summarizes it and suggests a priority for a support agent to review.",
-        nodes: { ticket: "New ticket", api: "API", db: "PostgreSQL", llm: "AI triage", agent: "Agent review" },
-        captions: { api: "NestJS", db: "Tickets", llm: "Suggests priority" },
       },
     },
   },
@@ -133,7 +121,7 @@ const en = {
       integrations: {
         title: "Generative AI & MCP",
         summary: "Bringing LLMs into real apps: prompt engineering, structured output, tool calling and MCP, while keeping keys and costs under control.",
-        applying: "IncidentHub: AI triage that summarizes each ticket and suggests its priority.",
+        applying: "",
       },
       java: {
         title: "Java & Spring Boot",
@@ -145,7 +133,7 @@ const en = {
   experience: {
     eyebrow: "Experience",
     title: "Experience & education",
-    lead: "Support work taught me how enterprise systems fail. Development work is where I build things that hold up.",
+    lead: "What I delivered for customers, teams and the community.",
     more: "More details",
     highlightsLabel: "Highlights",
     highlights: [
@@ -162,10 +150,10 @@ const en = {
         role: "Technical Support Specialist",
         org: "OpenText",
         bullets: [
-          "Resolve production incidents for global enterprise customers using LoadRunner and ALM. Troubleshoot SSO, OAuth and integration failures to help restore access to business-critical testing platforms.",
-          "Closed 228 enterprise support cases over six months, from December 2025 through May 2026.",
-          "Work with Operations, Engineering and R&D on escalated cases, providing reproduction steps and diagnostic evidence. Keep customers informed through troubleshooting, fixes and validation.",
-          "Built Timer SaaS Team, a browser extension that returns agents to Available after breaks, with a countdown, logs and timer recovery.",
+          "Closed 228 enterprise support cases from December 2025 through May 2026.",
+          "Troubleshoot SSO, OAuth and integration failures for global customers using LoadRunner and ALM, helping restore access to business-critical testing platforms.",
+          "Share reproduction steps and diagnostics with Operations, Engineering and R&D on escalated cases, and keep customers informed through fixes and validation.",
+          "Built Timer SaaS Team, a browser extension the support team uses to return to Available after breaks.",
         ],
       },
       {
@@ -174,8 +162,8 @@ const en = {
         role: "Application Developer",
         org: "Government of Ontario",
         bullets: [
-          "Contributed to prototypes in the Rapid Prototype Design Unit. Worked with designers and developers to add features and fix interface bugs on an internal React page.",
-          "Earned a Very Good rating in my first work term. My supervisor highlighted how quickly I learned new tools and applied them to assigned prototypes.",
+          "Earned a \u201cVery Good\u201d first-term rating. My supervisor noted how quickly I applied new tools to prototypes.",
+          "Worked with designers and developers in the Rapid Prototype Design Unit to add features and fix interface bugs on an internal React page.",
         ],
       },
       {
@@ -184,7 +172,7 @@ const en = {
         role: "Technical Support Engineer",
         org: "Hispanotech",
         bullets: [
-          "Organized workshops and networking events for Latin American tech professionals in Canada. Featured by Correo Canadiense for my volunteer work.",
+          "Organized workshops and networking events for Latin American tech professionals in Canada. Correo Canadiense featured my volunteer work.",
         ],
       },
       {
