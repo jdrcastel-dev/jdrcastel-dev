@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://jdrcastel-dev.github.io/jdrcastel-dev/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/jdcastel/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/jdrcastel/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jdrcastel@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -14,12 +14,12 @@
 
 ### 🧑‍💻 About me
 
-- Software developer focused on **React, TypeScript and Node.js**, with a background in production support. Looking for a role where I can build useful web applications across the stack.
+- Software developer focused on **React, TypeScript and Node.js**, with a background in production support. I'm looking for a software developer role where I can build useful web applications across the stack, contribute to a team and grow as an engineer.
 - **AWS Certified Cloud Practitioner.** I built a containerized REST API on AWS with Docker and CI/CD to ECS.
-- Day job: **Technical Support Specialist at OpenText**, resolving production incidents for enterprise customers (228 cases closed in six months). I know how real systems fail.
+- Day job: **Technical Support Specialist at OpenText**, where I closed **228 enterprise support cases** from December 2025 through May 2026. I know how real systems fail.
 - I build with **Claude Code** and **GitHub Copilot** every day, and built a browser extension the OpenText support team uses.
-- 🌱 **Learning now:** GenAI (LLM APIs, prompt engineering, agentic workflows, MCP) and **OpenAI Codex**, which I'm applying in **IncidentHub**'s AI-assisted ticket triage. Also learning Spring Boot.
-- 💸 Building **Kasshy**, a personal finance app for newcomers and young people in Canada.
+- 🌱 **Learning now:** GenAI (LLM APIs, prompt engineering, agentic workflows, MCP) and **OpenAI Codex**. Also learning Spring Boot.
+- 💸 Built **[Kasshy](https://kasshy.com/)**, a personal finance app that helps newcomers and young people in Canada see what's left in their monthly budget.
 - 🎓 Advanced Diploma, Computer Programming and Analysis — **Seneca Polytechnic** (President's Honour List).
 
 ### 🛠️ Tech stack
@@ -59,9 +59,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Kasshy** | Personal finance app for newcomers and young people in Canada: import bank transactions, sort spending by category and see how much is left in the monthly budget | Next.js, TypeScript, NestJS, PostgreSQL, Prisma |
+| **Kasshy** · [kasshy.com](https://kasshy.com/) | Helps newcomers and young people in Canada import bank transactions, categorize spending and see what's left in their monthly budget | Next.js, TypeScript, NestJS, PostgreSQL, Prisma |
 | **Fragments** · [API](https://github.com/jdrcastel-dev/Microservice-fragments-Cloud-Computing) · [UI](https://github.com/jdrcastel-dev/Microservice-fragments-UI) | Web interface and API for storing and converting text and images; Cognito sign-in, tests in GitHub Actions, tagged releases deploy to Amazon ECS | Node.js, Express, AWS, Docker |
-| **IncidentHub** | Ticket API that flags missed response deadlines, with an AI-assisted triage step that suggests a priority for an agent to review | TypeScript, NestJS, PostgreSQL, Prisma |
 
 **Web extensions:** **Timer SaaS Team** (built at OpenText): returns agents to Available after breaks in the OpenText SaaS Unified Tool, with countdown, logs and timer recovery (JavaScript, Manifest V3).
 

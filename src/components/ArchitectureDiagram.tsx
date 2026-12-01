@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties, type ComponentType } from "react";
-import { Archive, Database, FileSpreadsheet, KeyRound, Monitor, Server, Sparkles, Ticket } from "lucide-react";
+import { Archive, Database, FileSpreadsheet, KeyRound, Monitor, Server } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { Content } from "@/i18n";
 
@@ -38,21 +38,6 @@ const specs: Record<DiagramId, Spec> = {
       ["api", "auth", 0.9],
       ["api", "data", 1],
       ["api", "meta", 1.1],
-    ],
-  },
-  incidenthub: {
-    columns: [
-      [{ id: "ticket", icon: Ticket }],
-      [{ id: "api", icon: Server }],
-      [
-        { id: "db", icon: Database },
-        { id: "llm", icon: Sparkles },
-      ],
-    ],
-    edges: [
-      ["ticket", "api", 0],
-      ["api", "db", 0.9],
-      ["api", "llm", 1.1],
     ],
   },
 };

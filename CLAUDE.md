@@ -85,7 +85,7 @@ folds it into the `animation` shorthand otherwise and browsers drop it.
 - **About:** words light up line by line as you scroll (`.read-word`, CSS view timelines; static where unsupported).
 - **Projects:** filter pill slides between filters (Motion `layoutId`), cards fade/reflow (`AnimatePresence`,
   `layout="position"`), border beam on the featured Kasshy card, "How it works" architecture diagrams with light
-  pulses for Kasshy, Fragments and IncidentHub (`ArchitectureDiagram.tsx`; pulses pause off screen).
+  pulses for Kasshy and Fragments (`ArchitectureDiagram.tsx`; pulses pause off screen).
 - **Card spotlight:** blue glow that follows the mouse on every card (projects, hero stats, skills, learning, contact).
 - **Experience timeline:** line fills and dots light up with scroll.
 - **Theme switch:** circle reveal from the toggle (View Transitions).
@@ -116,11 +116,13 @@ Magic UI (`magicui.design`) is blocked too: read components from GitHub (`magicu
   Node.js, PostgreSQL, Jest, LDAP or Power Apps claims: Juan found those exaggerated).
 - OpenText products: LoadRunner Enterprise, ALM/Quality Center, UFT One. Seneca: May 2021 – Apr 2024.
 - Timer SaaS Team is a **web extension**: it shows under "All" (last) and under its own "Extensions" filter.
-- Kasshy (with K; formerly "Casshy"): personal finance app for newcomers and young people in Canada. Per Juan's Nov 27
-  resume it imports bank transactions, sorts spending by category and shows what's left of the monthly budget
-  (Next.js web, NestJS API, PostgreSQL). No public repo or demo link yet.
-- **Source of truth:** Juan's resume PDF in `public/` (Nov 27). Site text follows it; the site adds the Learning tab,
-  the hero cards Juan chose, Timer SaaS Team and the "Tools & AI" skills (Claude Code, Copilot, Linux).
+- Kasshy (with K; formerly "Casshy"): personal finance app for newcomers and young people in Canada. It imports bank
+  transactions, categorizes spending and shows what's left of the monthly budget (Next.js web, NestJS API,
+  PostgreSQL). Live at https://kasshy.com/ (repo is private: no "Code" link).
+- IncidentHub is no longer on the resume, so it is not on the site either (no public repo).
+- **Source of truth:** Juan's resume PDF in `public/` (Dec 1, "Juan Castelblanco · Software Developer"). Site text
+  follows it, leading with impact (results first). The site adds the Learning tab, the hero cards Juan chose, Timer
+  SaaS Team and the "Tools & AI" skills (Claude Code, Copilot, Linux). LinkedIn is `linkedin.com/in/jdrcastel`.
 
 ## Decision log
 
@@ -195,3 +197,7 @@ Magic UI (`magicui.design`) is blocked too: read components from GitHub (`magicu
   "Next level" round: "How it works" diagrams for Kasshy and IncidentHub (same pulse style as Fragments), Highlights
   cards in Experience (228 cases, Very Good rating, Correo Canadiense, Honour List), schema.org Person JSON-LD.
   No status badges or roadmap on projects.
+- 2026-12: New resume (Dec 1) on the site. Juan wants the site to project what the resume projects and to talk about
+  impact, not just tasks: hero shows the profile summary under the heading, About opens with the resume summary word
+  for word, bullets lead with results (228 cases, Very Good rating, Correo Canadiense). Projects: Kasshy (with a
+  kasshy.com link) and Fragments, plus Timer under Extensions; IncidentHub removed.

@@ -30,7 +30,8 @@ const roleWords = t.hero.role.split(" ").map((w, i) => ({ w, i: i + helloWords.l
       <span class="block">{helloWords.map((w, i) => <><span class="hero-word" style={`--i:${i}`}>{w}</span>{" "}</>)}</span>
       <span class="block text-brand">{roleWords.map(({ w, i }) => <><span class="hero-word" style={`--i:${i}`}>{w}</span>{" "}</>)}</span>
     </h1>
-    <div class="hero-in mt-10 flex flex-wrap items-center justify-center gap-1.5" style="--d:350ms">
+    <p class="hero-in mt-6 max-w-2xl text-lg text-pretty text-muted-foreground" style="--d:250ms">{t.hero.lead}</p>
+    <div class="hero-in mt-8 flex flex-wrap items-center justify-center gap-1.5" style="--d:350ms">
       <a href="#projects" class={buttonVariants({ size: "lg" })}>
         {t.hero.ctaProjects}
         <ArrowRight aria-hidden="true" />
