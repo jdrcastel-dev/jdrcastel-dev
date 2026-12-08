@@ -32,31 +32,21 @@ export const learningChips: Record<string, { icon: string; items: string[] }> = 
 
 export type ProjectMeta = {
   stack: Skill[];
-  tags: ("web" | "backend" | "aws")[];
   links: { key: "site" | "api" | "ui" | "code"; href: string }[];
   featured?: boolean;
-  group?: "extension"; // shown under "All" and the Extensions filter
 };
 
 export const projectMeta: Record<string, ProjectMeta> = {
   kasshy: {
     featured: true,
     stack: chips("Next.js", "TypeScript", "NestJS", "PostgreSQL", "Prisma"),
-    tags: ["web", "backend"],
     links: [{ key: "site", href: "https://kasshy.com/" }],
   },
   fragments: {
     stack: chips("Node.js", "Express", "AWS", "Docker"),
-    tags: ["web", "backend", "aws"],
     links: [
       { key: "api", href: "https://github.com/jdrcastel-dev/Microservice-fragments-Cloud-Computing" },
       { key: "ui", href: "https://github.com/jdrcastel-dev/Microservice-fragments-UI" },
     ],
-  },
-  timer: {
-    group: "extension",
-    stack: chips("JavaScript", "Manifest V3", "Service worker"),
-    tags: ["web"],
-    links: [],
   },
 };

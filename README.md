@@ -62,7 +62,6 @@
 | **Kasshy** · [kasshy.com](https://kasshy.com/) | Helps newcomers and young people in Canada import bank transactions, categorize spending and see what's left in their monthly budget | Next.js, TypeScript, NestJS, PostgreSQL, Prisma |
 | **Fragments** · [API](https://github.com/jdrcastel-dev/Microservice-fragments-Cloud-Computing) · [UI](https://github.com/jdrcastel-dev/Microservice-fragments-UI) | Web interface and API for storing and converting text and images; Cognito sign-in, tests in GitHub Actions, tagged releases deploy to Amazon ECS | Node.js, Express, AWS, Docker |
 
-**Web extensions:** **Timer SaaS Team** (built at OpenText): returns agents to Available after breaks in the OpenText SaaS Unified Tool, with countdown, logs and timer recovery (JavaScript, Manifest V3).
 
 ### 💼 Experience
 

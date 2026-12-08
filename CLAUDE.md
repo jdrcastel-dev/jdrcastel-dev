@@ -23,10 +23,9 @@ This repo is also Juan's GitHub profile repo: `README.md` is his profile page, n
 ## Stack
 
 - Astro 7 (static output, one page)
-- React 19 islands only where there is interaction (`client:visible`): projects (filters, "How it works"
-  diagrams) and skills/learning tabs. Experience "More details" is a native `<details>` (no JS).
-- Animation libraries: **Motion** (`motion/react`, React islands only, `LazyMotion` + `m` with `domMax` loaded on
-  demand from `src/lib/motion-features.ts`), **Lenis** (smooth scroll, `Layout.astro`), **simple-icons** (build time
+- React 19 islands only where there is interaction (`client:visible`): projects ("How it works" diagrams) and
+  skills/learning tabs. Experience "More details" is a native `<details>` (no JS).
+- Animation libraries: **Lenis** (smooth scroll, `Layout.astro`), **simple-icons** (build time
   only: logos become one cached sprite at `/tech-icons.svg`). Magic UI patterns are adapted by hand (see below).
 - Tailwind CSS v4 + shadcn/ui (new-york style, neutral base, blue `brand` accent) in `src/components/ui/`
 - Fonts: Geist and Geist Mono through the Astro Fonts API with the local provider, from the
@@ -83,8 +82,8 @@ folds it into the `animation` shorthand otherwise and browsers drop it.
 - **Header progress line:** CSS scroll timeline, JS fallback in `Nav.astro`.
 - **Section titles:** slide up from a mask when the header reveals (`.title-mask` in `Section.astro`).
 - **About:** words light up line by line as you scroll (`.read-word`, CSS view timelines; static where unsupported).
-- **Projects:** filter pill slides between filters (Motion `layoutId`), cards fade/reflow (`AnimatePresence`,
-  `layout="position"`), border beam on the featured Kasshy card, "How it works" architecture diagrams with light
+- **Projects:** case-study cards (story on one side, "How it works" on the other, alternating), border beam on the
+  featured Kasshy card, "How it works" architecture diagrams with light
   pulses for Kasshy and Fragments (`ArchitectureDiagram.tsx`; pulses pause off screen).
 - **Card spotlight:** blue glow that follows the mouse on every card (projects, hero stats, skills, learning, contact).
 - **Experience timeline:** line fills and dots light up with scroll.
@@ -115,14 +114,13 @@ Magic UI (`magicui.design`) is blocked too: read components from GitHub (`magicu
 - Ontario Government internship: an internal web page with React, working with developers and designers (no Next.js,
   Node.js, PostgreSQL, Jest, LDAP or Power Apps claims: Juan found those exaggerated).
 - OpenText products: LoadRunner Enterprise, ALM/Quality Center, UFT One. Seneca: May 2021 – Apr 2024.
-- Timer SaaS Team is a **web extension**: it shows under "All" (last) and under its own "Extensions" filter.
 - Kasshy (with K; formerly "Casshy"): personal finance app for newcomers and young people in Canada. It imports bank
   transactions, categorizes spending and shows what's left of the monthly budget (Next.js web, NestJS API,
   PostgreSQL). Live at https://kasshy.com/ (repo is private: no "Code" link).
 - IncidentHub is no longer on the resume, so it is not on the site either (no public repo).
 - **Source of truth:** Juan's resume PDF in `public/` (Dec 1, "Juan Castelblanco · Software Developer"). Site text
-  follows it, leading with impact (results first). The site adds the Learning tab, the hero cards Juan chose, Timer
-  SaaS Team and the "Tools & AI" skills (Claude Code, Copilot, Linux). LinkedIn is `linkedin.com/in/jdcastel`.
+  follows it, leading with impact (results first). The site adds the Learning tab, the hero cards Juan chose and the
+  "Tools & AI" skills (Claude Code, Copilot, Linux). LinkedIn is `linkedin.com/in/jdcastel`.
 
 ## Decision log
 
@@ -203,3 +201,6 @@ Magic UI (`magicui.design`) is blocked too: read components from GitHub (`magicu
   kasshy.com link) and Fragments, plus Timer under Extensions; IncidentHub removed.
 - 2026-12: LinkedIn is `https://www.linkedin.com/in/jdcastel/` (Juan confirmed). Fixed on the site, README and the
   resume PDF's link.
+- 2026-12: Timer SaaS Team removed everywhere (Juan: "muy paila"). Projects are two case studies, Kasshy then
+  Fragments: full-width cards with the story (number, impact summary, what it does, stack, link buttons) on one side
+  and the "How it works" diagram on the other, alternating sides. No filters; Motion removed (no longer used).
