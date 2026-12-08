@@ -49,11 +49,10 @@ const en = {
     eyebrow: "Projects",
     title: "Selected work",
     lead: "What I've built and what it does for the people who use it.",
-    filters: { all: "All", web: "Web", backend: "Backend", aws: "AWS", extensions: "Extensions" },
     stackLabel: "Tech stack",
     whatTitle: "What it does",
     howTitle: "How it works",
-    links: { site: "kasshy.com", api: "API code", ui: "UI code", code: "Code" },
+    links: { site: "Visit kasshy.com", api: "API code", ui: "UI code", code: "Code" },
     items: [
       {
         id: "kasshy",
@@ -71,15 +70,6 @@ const en = {
         bullets: [
           "Users sign in with Amazon Cognito and can retrieve a saved fragment in another format, such as Markdown to HTML.",
           "Every tagged release is tested in GitHub Actions and deployed to Amazon ECS automatically.",
-        ],
-      },
-      {
-        id: "timer",
-        title: "Timer SaaS Team",
-        summary: "A browser extension the OpenText SaaS support team uses to get back to Available after breaks.",
-        bullets: [
-          "After an agent saves a 15-minute break or 1-hour lunch, it counts down and sets the agent back to Available automatically.",
-          "Countdown, downloadable JSON logs, and timer recovery after a page refresh or browser restart.",
         ],
       },
     ],
@@ -153,7 +143,6 @@ const en = {
           "Closed 228 enterprise support cases from December 2025 through May 2026.",
           "Troubleshoot SSO, OAuth and integration failures for global customers using LoadRunner and ALM, helping restore access to business-critical testing platforms.",
           "Share reproduction steps and diagnostics with Operations, Engineering and R&D on escalated cases, and keep customers informed through fixes and validation.",
-          "Built Timer SaaS Team, a browser extension the support team uses to return to Available after breaks.",
         ],
       },
       {
