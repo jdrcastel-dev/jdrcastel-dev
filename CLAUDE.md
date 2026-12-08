@@ -122,7 +122,7 @@ Magic UI (`magicui.design`) is blocked too: read components from GitHub (`magicu
 - IncidentHub is no longer on the resume, so it is not on the site either (no public repo).
 - **Source of truth:** Juan's resume PDF in `public/` (Dec 1, "Juan Castelblanco · Software Developer"). Site text
   follows it, leading with impact (results first). The site adds the Learning tab, the hero cards Juan chose, Timer
-  SaaS Team and the "Tools & AI" skills (Claude Code, Copilot, Linux). LinkedIn is `linkedin.com/in/jdrcastel`.
+  SaaS Team and the "Tools & AI" skills (Claude Code, Copilot, Linux). LinkedIn is `linkedin.com/in/jdcastel`.
 
 ## Decision log
 
@@ -201,3 +201,5 @@ Magic UI (`magicui.design`) is blocked too: read components from GitHub (`magicu
   impact, not just tasks: hero shows the profile summary under the heading, About opens with the resume summary word
   for word, bullets lead with results (228 cases, Very Good rating, Correo Canadiense). Projects: Kasshy (with a
   kasshy.com link) and Fragments, plus Timer under Extensions; IncidentHub removed.
+- 2026-12: LinkedIn is `https://www.linkedin.com/in/jdcastel/` (Juan confirmed). Fixed on the site, README and the
+  resume PDF's link.

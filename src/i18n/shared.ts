@@ -4,7 +4,7 @@ export const person = {
   name: "Juan David Rodriguez Castelblanco",
   short: "Juan Castelblanco",
   email: "jdrcastel@gmail.com",
-  linkedin: "https://www.linkedin.com/in/jdrcastel/",
+  linkedin: "https://www.linkedin.com/in/jdcastel/",
   github: "https://github.com/jdrcastel-dev",
   resume: "Resume_Juan_Castelblanco.pdf",
 };
